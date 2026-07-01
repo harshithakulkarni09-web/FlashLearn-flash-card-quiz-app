@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Database (auto-generated at runtime)
+database/flashcards.db
+database/flashcards.db-journal
+database/flashcards.db-wal
+database/flashcards.db-shm
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
